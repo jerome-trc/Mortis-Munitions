@@ -38,19 +38,19 @@ MERCH_FLAVOR_TARONGA = "Hot, jammy and ready for tons of penetrative fun! Till y
 MERCH_TAG_TARONGA = "P.M.I. 'Taronga' 6mm SAW";
 MERCH_CAT_MORTISMUNITIONS = "Mortis Munitions";
 
-// Featherduster .066 Bore Pistol
+// Gallopavo .066 Bore Pistol
 OB_SHOTPISTOL = "%o got furiously dusted by %k.";
-PICKUP_SHOTPISTOL = "You got a Featherduster!";
-TAG_SHOTPISTOL = "P.M.I. \'Featherduster\' Farming Shotgun";
+PICKUP_SHOTPISTOL = "You got a Gallopavo!";
+TAG_SHOTPISTOL = "P.M.I. \'Gallopavo\' Farming Shotgun";
 
-TAG_066MAG10 = "\'Featherduster\' 10-Round Clip";
-PICKUP_066MAG10 = "You got a \'Featherduster\' clip.";
+TAG_066MAG10 = "\'Gallopavo\' 10-Round Clip";
+PICKUP_066MAG10 = "You got a \'Gallopavo\' clip.";
 
 MERCH_FLAVOR_SHOTPISTOL = "Perfect for dealing with any pests you may come across.";
-MERCH_TAG_SHOTPISTOL = "P.M.I. \'Featherduster\' Shotgun";
+MERCH_TAG_SHOTPISTOL = "P.M.I. \'Gallopavo\' Shotgun";
 
 MERCH_FLAVOR_SHOTPISTOLCLIP = "If it doesn't kill, just shoot again! If that still doesn't kill, shoot again!";
-MERCH_TAG_SHOTPISTOLCLIP = "\'Featherduster\' 10-Round Clip";
+MERCH_TAG_SHOTPISTOLCLIP = "\'Gallopavo\' 10-Round Clip";
 
 SHTPWH_ALTFIRE = "  Work slide\n";
 SHTPWH_AFIREPUNL = "  Unload chamber\n";

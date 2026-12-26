@@ -4,7 +4,7 @@ addAmmoUser => { "ammoName": "HD6mmFlechetteAmmo", "name": "HDTaronga" }
 
 addWeaponCrateFilter => { "name": "HDTaronga", "allowed": "#mm_enable_taronga" }
 
-addSpawnTableSingleEntry => { "tableName": "ChaingunReplaces", "name": "HDTarongaRandom", "weight": "#taronga_chaingun_spawn_weight", "persists": "#mm_weapon_persistency" }
+addSpawnTableSingleEntry => { "enabled": "#mm_enable_taronga", "tableName": "ChaingunReplaces", "name": "HDTarongaRandom", "weight": "#taronga_chaingun_spawn_weight", "persists": "#mm_weapon_persistency" }
 
 newMerchantStoreItem => { "enabled": "#mm_enable_taronga", "type": "weapon", "category": "$MERCH_CAT_MORTISMUNITIONS", "item": "HDTaronga", "icon": "HRFPA0", "displayName": "$MERCH_TAG_TARONGA", "basePrice": "#hdm_taronga_price", "flavorText": "$MERCH_FLAVOR_TARONGA" }
 
@@ -18,8 +18,8 @@ addStorageItemListFilter => { "name": "HD10mMag30", "allowed": "#mm_enable_curra
 addStorageItemListFilter => { "name": "HDCurrawong", "allowed": "#mm_enable_currawong" }
 addWeaponCrateFilter => { "name": "HDCurrawong", "allowed": "#mm_enable_currawong" }
 
-addSpawnTableSingleEntry => { "tableName": "ClipBoxReplaces", "name": "HDCurrawongRandom", "weight": "#currawong_clipbox_spawn_weight", "persists": "#mm_weapon_persistency" }
-addSpawnTableSingleEntry => { "tableName": "ClipBoxReplaces", "name": "HD10mMag30Random", "weight": "#currawongmag_clipbox_spawn_weight", "persists": "#mm_weapon_persistency" }
+addSpawnTableSingleEntry => { "enabled": "#mm_enable_currawong", "tableName": "ClipBoxReplaces", "name": "HDCurrawongRandom", "weight": "#currawong_clipbox_spawn_weight", "persists": "#mm_weapon_persistency" }
+addSpawnTableSingleEntry => { "enabled": "#mm_enable_currawong", "tableName": "ClipBoxReplaces", "name": "HD10mMag30Random", "weight": "#currawongmag_clipbox_spawn_weight", "persists": "#mm_weapon_persistency" }
 
 newMerchantStoreItem => { "enabled": "#mm_enable_currawong", "type": "weapon", "category": "$MERCH_CAT_MORTISMUNITIONS", "item": "HDCurrawong", "icon": "CWRPA0", "displayName": "$MERCH_TAG_CURRAWONG", "basePrice": "#hdm_currawong_price", "flavorText": "$MERCH_FLAVOR_CURRAWONG" }
 newMerchantStoreItem => { "enabled": "#mm_enable_currawong", "type": "mag", "category": "$MERCH_CAT_MORTISMUNITIONS", "item": "HD10mMag30", "icon": "CWNMA0", "displayName": "$MERCH_TAG_CURRAWONGMAG", "basePrice": "#hdm_currawongmag_price", "flavorText": "$MERCH_FLAVOR_CURRAWONGMAG" }
@@ -28,8 +28,8 @@ newMerchantStoreItem => { "enabled": "#mm_enable_currawong", "type": "mag", "cat
 addAmmoUser => { "ammoName": "HD069BoreAmmo", "name": "HDShotPistol" }
 addAmmoUser => { "ammoName": "HD066Clip10", "name": "HDShotPistol" }
 
-addSpawnTableSingleEntry => { "tableName": "ClipMagReplaces", "name": "HDShotpistolRandom", "weight": "#fduster_clipmag_spawn_weight", "persists": "#mm_weapon_persistency" }
-addSpawnTableSingleEntry => { "tableName": "ShellBoxReplaces", "name": "HD066Clip10Random", "weight": "#fdusterclip_shellbox_spawn_weight", "persists": "#mm_weapon_persistency" }
+addSpawnTableSingleEntry => { "enabled": "#mm_enable_shotpistol", "tableName": "ClipMagReplaces", "name": "HDShotpistolRandom", "weight": "#fduster_clipmag_spawn_weight", "persists": "#mm_weapon_persistency" }
+addSpawnTableSingleEntry => { "enabled": "#mm_enable_shotpistol", "tableName": "ShellBoxReplaces", "name": "HD066Clip10Random", "weight": "#fdusterclip_shellbox_spawn_weight", "persists": "#mm_weapon_persistency" }
 
 addStorageItemListFilter => { "name": "HD066Clip10", "allowed": "#mm_enable_shotpistol" }
 addStorageItemListFilter => { "name": "HDShotPistol", "allowed": "#mm_enable_shotpistol" }
@@ -43,8 +43,8 @@ addAmmoUser => { "ammoName": "FourMilAmmo", "name": "JuncoPistol" }
 addAmmoUser => { "ammoName": "HD4mMag25", "name": "JuncoPistol" }
 addAmmoUser => { "ammoName": "MM_4mmSealant", "name": "JuncoPistol" }
 
-addSpawnTableSingleEntry => { "tableName": "ClipBoxReplaces", "name": "HDJuncoRandom", "weight": "#junco_clipbox_spawn_weight", "persists": "#mm_weapon_persistency" }
-addSpawnTableSingleEntry => { "tableName": "ClipMagReplaces", "name": "HD4mMag25Random", "weight": "#juncomag_clipmag_spawn_weight", "persists": "#mm_weapon_persistency" }
+addSpawnTableSingleEntry => { "enabled": "#mm_enable_junco", "tableName": "ClipBoxReplaces", "name": "HDJuncoRandom", "weight": "#junco_clipbox_spawn_weight", "persists": "#mm_weapon_persistency" }
+addSpawnTableSingleEntry => { "enabled": "#mm_enable_junco", "tableName": "ClipMagReplaces", "name": "HD4mMag25Random", "weight": "#juncomag_clipmag_spawn_weight", "persists": "#mm_weapon_persistency" }
 
 addStorageItemListFilter => { "name": "HD4mMag25", "allowed": "#mm_enable_junco" }
 addStorageItemListFilter => { "name": "MM_4mmSealant", "allowed": "#mm_enable_sealant" }
@@ -59,11 +59,21 @@ addAmmoUser => { "ammoName": "FourMilAmmo", "name": "HDTrocaz" }
 addAmmoUser => { "ammoName": "HD4mMag25", "name": "HDTrocaz" }
 addAmmoUser => { "ammoName": "MM_4mmSealant", "name": "HDTrocaz" }
 
-addSpawnTableSingleEntry => { "tableName": "ClipBoxReplaces", "name": "HDTrocazRandom", "weight": "#trocaz_clipbox_spawn_weight", "persists": "#mm_weapon_persistency" }
+addSpawnTableSingleEntry => { "enabled": "#mm_enable_trocaz", "tableName": "ClipBoxReplaces", "name": "HDTrocazRandom", "weight": "#trocaz_clipbox_spawn_weight", "persists": "#mm_weapon_persistency" }
 addStorageItemListFilter => { "name": "HDTrocaz", "allowed": "#mm_enable_trocaz" }
 addWeaponCrateFilter => { "name": "HDTrocaz", "allowed": "#mm_enable_trocaz" }
 
 newMerchantStoreItem => { "enabled": "#mm_enable_trocaz", "type": "weapon", "category": "$MERCH_CAT_MORTISMUNITIONS", "item": "HDTrocaz", "icon": "JNCOP0", "displayName": "$MERCH_TAG_TROCAZ", "basePrice": "#hdm_trocaz_price", "flavorText": "$MERCH_FLAVOR_TROCAZ" }
+
+// Cayanesis
+addAmmoUser => { "ammoName": "MM_CayanesisMag", "name": "MM_Cayanesis" }
+addAmmoUser => { "ammoName": "HD6mmFlechetteAmmo", "name": "MM_Cayanesis" }
+
+addSpawnTableSingleEntry => { "enabled": "#mm_enable_cayanesis", "tableName": "ChaingunReplaces", "name": "MM_CayanesisRandom", "weight": "#cayanesis_vulc_spawn_weight", "persists": "#mm_weapon_persistency" }
+addStorageItemListFilter => { "name": "MM_Cayanesis", "allowed": "#mm_enable_cayanesis" }
+addWeaponCrateFilter => { "name": "MM_Cayanesis", "allowed": "#mm_enable_cayanesis" }
+
+newMerchantStoreItem => { "enabled": "#mm_enable_cayanesis", "type": "weapon", "category": "$MERCH_CAT_MORTISMUNITIONS", "item": "MM_Cayanesis", "icon": "CYNPA0", "displayName": "$MERCH_TAG_CAYANESIS", "basePrice": "#hdm_cayanesis_price", "flavorText": "$MERCH_FLAVOR_CAYANESIS" }
 
 // Misc
 addSpawnTableSingleEntry => { "enabled": "#mm_enable_sealant", "tableName": "ClipMagReplaces", "name": "HDSealantBoxPickup", "weight": "#sealant_spawn_weight", "persists": "#mm_weapon_persistency" }

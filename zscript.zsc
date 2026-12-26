@@ -14,3 +14,5 @@ const ENC_10MAG_LOADED = ENC_10MAG_EMPTY * 0.8;
 #include "zscript/Wigeon.zsc"
 //#include "zscript/Kakapo.zsc"
 #include "zscript/Cayanesis.zsc"
+#include "zscript/Azores.zsc"
+#include "zscript/Jaeger.zsc"

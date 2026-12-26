@@ -10,3 +10,19 @@ class MMFLDataHandler : StaticEventHandler {
         }
     }
 }
+
+// Like Steve Harvey once said...
+class MMKillHandler : EventHandler {
+    override void WorldThingDied(WorldEvent e) {
+        let mo = e.thing;
+        let inflictor = e.inflictor;
+
+        if (!(mo.Target is 'HDPlayerPawn')) return;
+        if(mo.bCountKill && !mo.bNoBlood && mo.health < mo.getGibHealth()) {
+            let pawn = HDPlayerPawn(mo.Target);
+            let gun = Azores(pawn.findinventory("Azores"));
+            if(gun)gun.weaponstatus[AZRSS_BAT]++;
+            pawn.A_StartSound("world/azores_buzz");
+        }
+    }
+}

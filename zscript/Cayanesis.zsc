@@ -597,6 +597,8 @@ class MM_CayanesisRandom:IdleDummy{
 			lll.vel=vel;
 			for(int i=0;i<5;i++)lll.args[i]=args[i];
 			if(!random(0,2))lll.weaponstatus[CYAS_SWITCHTYPE]=random(0,3);
+			spawn("MM_CayanesisMag",pos+(7,0,0),ALLOW_REPLACE);
+			spawn("MM_CayanesisMag",pos+(5,0,0),ALLOW_REPLACE);
 		}stop;
 	}
 }

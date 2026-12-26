@@ -349,4 +349,128 @@ Sprite "WGNMB0", 5, 9
 	}
 }
 
+Sprite "JGRAB0", 106, 132
+{
+	Offset -85, -95
+	Patch "JGRAA0", 0, 0
+}
+
+Sprite "JGRFA0", 62, 62
+{
+	Offset -130, -67
+	Patch "JGRFA0", 0, 0
+}
+
+Sprite "JGRLA0", 46, 22
+{
+	Offset 24, 22
+	Patch "JGRLG0", 0, 0
+	Patch "JGRMAGAT", 25, 14
+	Patch "FIRESEL", 19, 11
+}
+
+Sprite "JGRLB0", 48, 22
+{
+	Offset 24, 22
+	Patch "JGRLH0", 0, 0
+	Patch "JGRMAGAT", 25, 14
+	Patch "FIRESEL", 19, 11
+}
+
+Sprite "JGRLC0", 46, 20
+{
+	Offset 24, 20
+	Patch "JGRLG0", 0, 0
+	Patch "FIRESEL", 19, 11
+}
+
+Sprite "JGRLD0", 48, 20
+{
+	Offset 24, 20
+	Patch "JGRLH0", 0, 0
+	Patch "FIRESEL", 19, 11
+}
+
+Sprite "JGRLE0", 46, 22
+{
+	Offset 24, 22
+	Patch "JGRLG0", 0, 0
+	Patch "JGRMAGAT", 25, 14
+}
+
+Sprite "JGRLF0", 48, 22
+{
+	Offset 24, 22
+	Patch "JGRLH0", 0, 0
+	Patch "JGRMAGAT", 25, 14
+}
+
+Sprite "JGRLG0", 46, 20
+{
+	Offset 24, 20
+	Patch "JGRLG0", 0, 0
+}
+
+Sprite "JGRLH0", 48, 20
+{
+	Offset 24, 20
+	Patch "JGRLH0", 0, 0
+}
+
+Sprite "JGLLA0", 57, 22
+{
+	Offset 25, 22
+	Patch "JGLLG0", 0, 0
+	Patch "JGRMAGAT", 26, 14
+	Patch "FIRESEL", 20, 11
+}
+
+Sprite "JGLLB0", 57, 22
+{
+	Offset 25, 22
+	Patch "JGLLH0", 0, 0
+	Patch "JGRMAGAT", 26, 14
+	Patch "FIRESEL", 20, 11
+}
+
+Sprite "JGLLC0", 57, 20
+{
+	Offset 25, 20
+	Patch "JGLLG0", 0, 0
+	Patch "FIRESEL", 20, 11
+}
+
+Sprite "JGLLD0", 57, 20
+{
+	Offset 25, 20
+	Patch "JGLLH0", 0, 0
+	Patch "FIRESEL", 20, 11
+}
+
+Sprite "JGLLE0", 57, 22
+{
+	Offset 25, 22
+	Patch "JGLLG0", 0, 0
+	Patch "JGRMAGAT", 26, 14
+}
+
+Sprite "JGLLF0", 57, 22
+{
+	Offset 25, 22
+	Patch "JGLLH0", 0, 0
+	Patch "JGRMAGAT", 26, 14
+}
+
+Sprite "JGLLG0", 57, 20
+{
+	Offset 25, 20
+	Patch "JGLLG0", 0, 0
+}
+
+Sprite "JGLLH0", 57, 20
+{
+	Offset 25, 20
+	Patch "JGLLH0", 0, 0
+}
+
 // End of texture definitions

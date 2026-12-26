@@ -121,3 +121,10 @@ __Cayanesis__
 - Code based off of the SMG.
 - Name is part of the scientific name for the Gray-headed Kite.
 - Originally made for Satellaview and their love of Killzone.
+
+__Jaeger__
+
+- HUD/Viewsprite: LossForWords
+- World sprite: Potetobloke
+- Scope sprite on the hud/viewsprite: TG5/@Yummers!#8257
+- Original mod taken from is an AS Val liberator reskin by Harlie/harlieharhar on the hdest discord
